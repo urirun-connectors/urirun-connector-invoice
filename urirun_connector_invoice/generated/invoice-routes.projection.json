@@ -1,0 +1,134 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:78703816ef7e01b17cfa64e0d0751797dc04c2a684b406e0ada8df96d312370c",
+      "effects": [
+        "read"
+      ],
+      "id": "invoice://host/doctor/query/report",
+      "scheme": "invoice",
+      "source_id": "INVOICE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_invoice/connector.manifest.json",
+      "uri": "invoice://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:78703816ef7e01b17cfa64e0d0751797dc04c2a684b406e0ada8df96d312370c",
+      "effects": [
+        "read"
+      ],
+      "id": "invoice://host/file/query/parse",
+      "scheme": "invoice",
+      "source_id": "INVOICE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_invoice/connector.manifest.json",
+      "uri": "invoice://host/file/query/parse"
+    },
+    {
+      "content_sha256": "sha256:78703816ef7e01b17cfa64e0d0751797dc04c2a684b406e0ada8df96d312370c",
+      "effects": [
+        "read"
+      ],
+      "id": "invoice://host/folder/query/audit",
+      "scheme": "invoice",
+      "source_id": "INVOICE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_invoice/connector.manifest.json",
+      "uri": "invoice://host/folder/query/audit"
+    },
+    {
+      "content_sha256": "sha256:78703816ef7e01b17cfa64e0d0751797dc04c2a684b406e0ada8df96d312370c",
+      "effects": [
+        "read"
+      ],
+      "id": "invoice://host/ksef/folder/register",
+      "scheme": "invoice",
+      "source_id": "INVOICE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_invoice/connector.manifest.json",
+      "uri": "invoice://host/ksef/folder/register"
+    },
+    {
+      "content_sha256": "sha256:78703816ef7e01b17cfa64e0d0751797dc04c2a684b406e0ada8df96d312370c",
+      "effects": [
+        "read"
+      ],
+      "id": "invoice://host/ksef/query/build",
+      "scheme": "invoice",
+      "source_id": "INVOICE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_invoice/connector.manifest.json",
+      "uri": "invoice://host/ksef/query/build"
+    },
+    {
+      "content_sha256": "sha256:78703816ef7e01b17cfa64e0d0751797dc04c2a684b406e0ada8df96d312370c",
+      "effects": [
+        "read"
+      ],
+      "id": "invoice://host/ksef/query/parse",
+      "scheme": "invoice",
+      "source_id": "INVOICE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_invoice/connector.manifest.json",
+      "uri": "invoice://host/ksef/query/parse"
+    },
+    {
+      "content_sha256": "sha256:78703816ef7e01b17cfa64e0d0751797dc04c2a684b406e0ada8df96d312370c",
+      "effects": [
+        "read"
+      ],
+      "id": "invoice://host/ksef/query/upo",
+      "scheme": "invoice",
+      "source_id": "INVOICE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_invoice/connector.manifest.json",
+      "uri": "invoice://host/ksef/query/upo"
+    },
+    {
+      "content_sha256": "sha256:78703816ef7e01b17cfa64e0d0751797dc04c2a684b406e0ada8df96d312370c",
+      "effects": [
+        "read"
+      ],
+      "id": "invoice://host/ksef/query/validate",
+      "scheme": "invoice",
+      "source_id": "INVOICE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_invoice/connector.manifest.json",
+      "uri": "invoice://host/ksef/query/validate"
+    },
+    {
+      "content_sha256": "sha256:78703816ef7e01b17cfa64e0d0751797dc04c2a684b406e0ada8df96d312370c",
+      "effects": [
+        "read"
+      ],
+      "id": "invoice://host/ledger/query/list",
+      "scheme": "invoice",
+      "source_id": "INVOICE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_invoice/connector.manifest.json",
+      "uri": "invoice://host/ledger/query/list"
+    },
+    {
+      "content_sha256": "sha256:78703816ef7e01b17cfa64e0d0751797dc04c2a684b406e0ada8df96d312370c",
+      "effects": [
+        "read"
+      ],
+      "id": "invoice://host/receipt/query/draft",
+      "scheme": "invoice",
+      "source_id": "INVOICE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_invoice/connector.manifest.json",
+      "uri": "invoice://host/receipt/query/draft"
+    }
+  ],
+  "entry_count": 10,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "INVOICE_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_invoice/connector.registry.policy",
+  "spec_sha256": "sha256:bab32787b8353111192668069bd4ee6771b320bd577a59ca4ed85380af48a747",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
