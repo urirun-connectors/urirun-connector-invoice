@@ -1,0 +1,12 @@
+# wellmanifest.registry/toon@1 projection=INVOICE_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[10]{id,uri,source_kind,effects}:
+  invoice://host/doctor/query/report,invoice://host/doctor/query/report,connector,read
+  invoice://host/file/query/parse,invoice://host/file/query/parse,connector,read
+  invoice://host/folder/query/audit,invoice://host/folder/query/audit,connector,read
+  invoice://host/ksef/folder/register,invoice://host/ksef/folder/register,connector,read
+  invoice://host/ksef/query/build,invoice://host/ksef/query/build,connector,read
+  invoice://host/ksef/query/parse,invoice://host/ksef/query/parse,connector,read
+  invoice://host/ksef/query/upo,invoice://host/ksef/query/upo,connector,read
+  invoice://host/ksef/query/validate,invoice://host/ksef/query/validate,connector,read
+  invoice://host/ledger/query/list,invoice://host/ledger/query/list,connector,read
+  invoice://host/receipt/query/draft,invoice://host/receipt/query/draft,connector,read
